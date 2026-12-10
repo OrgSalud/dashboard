@@ -6,7 +6,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://astro.build/config
 export default defineConfig({
-  site: process.env.SITE_URL || 'https://OrgSalud.github.io',
+  site: process.env.SITE_URL || 'https://orgsalud.github.io',
   base: process.env.BASE_PATH || '/dashboard',
   output: 'static',
   build: {
